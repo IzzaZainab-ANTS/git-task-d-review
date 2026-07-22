@@ -1,0 +1,6 @@
+[submodule "task-b-review"]
+	path = task-b-review
+	url = https://github.com/IzzaZainab-ANTS/git-task-b-review.git
+[submodule "task-c-review"]
+	path = task-c-review
+	url = https://github.com/IzzaZainab-ANTS/git-task-c-review.git
